@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky Whale Salvage — CHGame Handheld Edition</title>
+<meta name="description" content="Fly over a sky whale, hook a chain of crates, smash pirates with your Wrecking Cable, chart a roguelite route, unleash the Whale Song, and defeat 3 Sky Bosses on the CHGame handheld.">
+<meta property="og:title" content="Sky Whale Salvage — CHGame Handheld Edition">
+<meta property="og:description" content="Hook a chain of crates, chart a roguelite route, unleash the Whale Song, and defeat 3 Sky Bosses in 38 KB on the CHGame handheld.">
+<meta property="og:image" content="media/cover.png">
+<style>
+  :root { --navy:#112255; --cream:#ffeebb; --gold:#ffcc22; --coral:#ff6655; --teal:#22ccbb; --sky:#77ccff; --whale:#4488cc; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--navy); color:var(--cream); font:17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  img, video { image-rendering: pixelated; display:block; max-width:100%; }
+  a { color:var(--sky); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  header { background: linear-gradient(var(--whale), var(--sky) 70%, #bbeeff); border-bottom:6px solid var(--gold); padding: 44px 0 36px; }
+  header .wrap { display:flex; gap:32px; align-items:center; flex-wrap:wrap; }
+  header img { width: 256px; height:256px; border:4px solid var(--navy); box-shadow: 8px 8px 0 var(--navy); background:var(--navy); }
+  h1 { margin:0; font-size: clamp(34px, 6vw, 58px); line-height:1.05; color:var(--gold); text-shadow: 3px 3px 0 var(--navy); letter-spacing:.5px; }
+  h1 span { color:var(--coral); display:block; }
+  .tag { margin:14px 0 22px; font-size:20px; color:var(--navy); font-weight:600; max-width: 520px; }
+  .btn { display:inline-block; background:var(--gold); color:var(--navy); font-weight:800; text-decoration:none; padding:12px 22px; border:3px solid var(--navy); box-shadow:4px 4px 0 var(--navy); margin:0 10px 10px 0; }
+  .btn.alt { background:var(--cream); }
+  .btn:hover { transform: translate(-1px,-1px); box-shadow:5px 5px 0 var(--navy); }
+  section { padding: 44px 0 8px; }
+  h2 { color:var(--gold); font-size:28px; margin:0 0 14px; }
+  .reel { max-width: 640px; margin: 0 auto; border:4px solid var(--gold); box-shadow: 8px 8px 0 #000a; background:#000; }
+  .reel video { width:100%; height:auto; }
+  .note { text-align:center; color:#aab8e0; font-size:14px; margin-top:12px; }
+  .shots { display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap:16px; margin-top: 8px; }
+  .shots figure { margin:0; background:#0a1640; border:3px solid #2a3c7a; padding:8px; }
+  .shots img { width:100%; height:auto; }
+  .shots figcaption { font-size:13px; color:#aab8e0; padding-top:6px; text-align:center; }
+  .cols { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:20px; }
+  .card { background:#0a1640; border:3px solid #2a3c7a; padding:18px 20px; }
+  .card h3 { margin:0 0 8px; color:var(--teal); }
+  table { border-collapse: collapse; width:100%; }
+  td, th { border:2px solid #2a3c7a; padding:8px 12px; text-align:left; vertical-align:top; }
+  th { background:#0a1640; color:var(--gold); }
+  kbd { background:var(--cream); color:var(--navy); border-radius:4px; padding:1px 7px; font-weight:800; }
+  footer { margin-top:56px; padding:26px 0 40px; border-top:4px solid var(--gold); color:#aab8e0; font-size:14px; }
+  footer p { margin: 6px 0; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="media/cover.png" width="256" height="256" alt="Cover art: the Daisy Bell flying over a sky whale carrying a village">
+    <div>
+      <h1>SKY WHALE <span>SALVAGE</span></h1>
+      <p class="tag">Hook a chain of crates, smash pirates with your Wrecking Cable, chart a roguelite route, unleash the Whale Song, and defeat 3 Sky Bosses — in 38 KB on the CHGame handheld.</p>
+      <a class="btn" href="download/SkyWhale.chgame" download>Download SkyWhale.chgame</a>
+      <a class="btn alt" href="#reel">Watch the reel</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="reel">
+    <h2>Sizzle reel</h2>
+    <div class="reel">
+      <video controls muted loop playsinline preload="metadata" poster="media/shot_title.png">
+        <source src="media/SkyWhale_sizzle.mp4" type="video/mp4">
+        <img src="media/SkyWhale_sizzle.gif" alt="Sizzle reel">
+      </video>
+    </div>
+    <p class="note">Recorded directly from the CHGame simulator. Free to play on Rev0 &amp; Rev1 hardware or emulator.</p>
+  </section>
+
+  <section>
+    <h2>What's inside</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>Chain, smash &amp; build</h3>
+        <p>Pick from <b>3 Airframes</b> (Daisy Bell, Swift Dart, Harpoon Skiff). Hook drifting crates into a chain, swing your <b>Wrecking Cable</b> into pirates, and drop chains on Marguerite's deck to unlock <b>5 Village Tier Perks</b> as porters scurry out.</p>
+      </div>
+      <div class="card">
+        <h3>Branching map &amp; weather</h3>
+        <p>Chart your path across 14 nodes and 6 columns: calm stages, Elite Skulls, <b>Gusting Winds</b>, <b>Lightning Strikes</b>, <b>Sky Bazaars</b>, <b>Cursed Relic Shrines</b>, and <b>Mystery Clouds</b> leading to a random Sky Boss.</p>
+      </div>
+      <div class="card">
+        <h3>10 Upgrades &amp; Whale Song</h3>
+        <p>10 stackable upgrades (up to Lv 3), Duo Synergies, and every Blueprint crate grants its own draft. Fill Marguerite's meter and press <kbd>SELECT</kbd> to blow away pirates and drag all crates onto her deck with the <b>Whale Song</b>.</p>
+      </div>
+      <div class="card">
+        <h3>3 Bosses, Bottles &amp; Music</h3>
+        <p>Face 3 pirate types (Gunners, Cargo Thieves, Harpooners) and <b>3 massive Sky Bosses</b> (Iron Gull, Storm Dreadnought, Sky Kraken). Collect 8 <b>Message Bottles</b>, earn 8 <b>Passport Stamps</b>, with chiptune buzzer music and flash saves.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Screens</h2>
+    <div class="shots">
+      <figure><img src="media/shot_title.png" alt="Logo start screen"><figcaption>Logo start screen</figcaption></figure>
+      <figure><img src="media/shot_hook.png" alt="Hooking a chain of crates"><figcaption>Hook &amp; bank chains</figcaption></figure>
+      <figure><img src="media/shot_draft.png" alt="Upgrade draft"><figcaption>Pick an upgrade</figcaption></figure>
+      <figure><img src="media/shot_event.png" alt="Event node"><figcaption>Bazaars, Shrines &amp; Mystery</figcaption></figure>
+      <figure><img src="media/shot_map.png" alt="Roguelite route map"><figcaption>14-node sky chart</figcaption></figure>
+      <figure><img src="media/shot_boss.png" alt="Sky Boss battle"><figcaption>3 massive Sky Bosses</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Controls</h2>
+    <p>One scheme everywhere: in the air the D-pad flies. In every menu the D-pad moves a highlighted box and <kbd>A</kbd> selects it.</p>
+    <table>
+      <tr><th>Button</th><th>In the air</th><th>In menus</th></tr>
+      <tr><td>D-pad</td><td>Fly</td><td>Move the highlight</td></tr>
+      <tr><td><kbd>A</kbd></td><td>Hook a crate in reach. With nothing in reach, release the chain.</td><td>Select</td></tr>
+      <tr><td><kbd>B</kbd></td><td>Fire pellets</td><td>Back</td></tr>
+      <tr><td><kbd>SELECT</kbd></td><td>Unleash Whale Song when meter is full</td><td>—</td></tr>
+      <tr><td><kbd>START</kbd></td><td>Pause</td><td>Resume</td></tr>
+    </table>
+    <p class="note" style="text-align:left">Hold START for 3 seconds to return to the CHGame menu.</p>
+  </section>
+
+  <section>
+    <h2>How to install</h2>
+    <p>Download <a href="download/SkyWhale.chgame" download>SkyWhale.chgame</a> and copy it to your CHGame's microSD card, or load it in a CHGame emulator. The cartridge includes binaries for both the <b>Rev0</b> and <b>Rev1</b> boards (~38 KB flash). High score, found Message Bottles, Passport Stamps, and sound settings are saved in flash.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Sky Whale Salvage</b> (CHGame Edition) &copy; 2026 Tony Mamacos. All rights reserved.</p>
+    <p>Free to download and redistribute unmodified and free of charge, complete with <a href="LICENSE.txt">LICENSE.txt</a> and <a href="THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>. Proprietary binary release &mdash; no source code is included.</p>
+  </div>
+</footer>
+</body>
+</html>

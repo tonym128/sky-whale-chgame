@@ -1,0 +1,91 @@
+SKY WHALE SALVAGE (CHGame Edition)
+Copyright (c) 2026 Tony Mamacos. All rights reserved.
+
+This is proprietary software. It is not open source. Nothing in this repository is
+licensed to you under any open-source licence, and no licence is granted by
+implication, by estoppel or by your having access to it, except as set out below.
+
+1. What this covers
+
+   "The Game" means SKY WHALE SALVAGE (CHGame Edition): its source code, compiled
+   binaries, the .chgame cartridge, generator scripts, and all of its art, sprites,
+   music, sound effects, text, names, logo, cover art and videos (including the
+   sizzle reel). The third-party components listed in THIRD_PARTY_NOTICES.md are
+   not part of the Game and stay under their own licences.
+
+2. Ownership
+
+   The Game is owned by Tony Mamacos (the "Author") and is protected by copyright
+   and other laws. The name "SKY WHALE SALVAGE" and the logo identify the Author's
+   game and may not be used for anything else.
+
+3. Permission to play
+
+   If you obtained a copy of the Game from the Author or from a distributor the
+   Author has authorised, or as a copy of the free release shared under section 4,
+   you may install it on CHGame hardware or a CHGame emulator you own or control,
+   and play it, for your own personal use.
+
+   You may take screenshots and record or stream video of yourself playing the Game,
+   and share them, including on monetised channels, provided you do not distribute
+   the Game itself.
+
+4. Sharing the free release
+
+   Where the Author has released a version of the Game free of charge, anyone may
+   copy and share that version's .chgame cartridge, binaries and sizzle reel,
+   including in community game collections, archives and multi-game cartridges,
+   provided that:
+   a. they are shared unmodified and complete, with this licence and
+      THIRD_PARTY_NOTICES.md;
+   b. no charge is made for the Game itself, and it is not bundled into anything
+      that is sold (charging only the actual cost of blank media or a physical
+      cartridge at cost is allowed);
+   c. the Author is credited as the author of SKY WHALE SALVAGE.
+   This does not cover the source code, or any version the Author sells. A paid
+   version may be shared only as its store's terms allow.
+
+5. What you may not do
+
+   Unless the Author has agreed in writing, section 4 allows it, or applicable law
+   expressly allows it despite this restriction, you may not:
+   a. copy, share, upload, sell, rent, lend, sublicense or otherwise distribute the
+      Game or any part of it, including the source code, binaries and cartridge;
+   b. modify, translate, or make derivative works of the Game, or extract and reuse
+      its art, sprites, music or sounds;
+   c. decompile, disassemble or reverse engineer the Game, except to the extent
+      applicable law permits this despite this restriction, including as needed to
+      relink the LGPL-licensed components described in THIRD_PARTY_NOTICES.md;
+   d. remove or alter any copyright notice, this licence or the third-party
+      notices;
+   e. use the Game, or any part of it, to train or build any machine-learning model
+      or dataset.
+
+6. Source code access
+
+   No source code is provided or licensed under this release. Having access to any
+   source code repository gives you no right to use, copy or distribute the source
+   code beyond what the Author has agreed with you in writing.
+
+7. Ending this licence
+
+   This licence ends automatically if you break its terms. When it ends you must
+   stop using the Game and delete every copy you have. Sections 2, 5, 8 and 9
+   continue to apply after it ends.
+
+8. No warranty
+
+   THE GAME IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT, TO THE FULLEST EXTENT THE LAW ALLOWS. Nothing in this licence
+   limits rights you have as a consumer that cannot lawfully be excluded.
+
+9. Limitation of liability
+
+   TO THE FULLEST EXTENT THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE FOR ANY INDIRECT,
+   INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR LOSS OF DATA (INCLUDING SAVED
+   GAMES), ARISING FROM THE USE OF OR INABILITY TO USE THE GAME. WHERE LIABILITY
+   CANNOT BE EXCLUDED, IT IS LIMITED TO THE AMOUNT YOU PAID FOR THE GAME.
+
+For permissions not covered here, including commercial distribution or licensing,
+contact the Author through the channel where you obtained the Game.
