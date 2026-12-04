@@ -12,6 +12,8 @@ or the `.chgame` cartridge.
 | Board support, startup code and CH32 peripheral drivers | same package, `cores/arduino` and `system/` | MIT, as stated by the package |
 | Arduino core API files (for example `HardwareSerial`, `Print`, `Stream`, `WString`, `abi.cpp`, `wiring_*`) | same package, `cores/arduino`, derived from the Arduino core | GNU Lesser General Public License 2.1 or later |
 | C and C++ runtime | `riscv-none-embed-gcc` 8.2.0 with newlib-nano | GCC Runtime Library Exception; newlib's BSD-style licences |
+| CHGame Web Emulator (`emu/CHGame_Emulator.*`) | `chgame_emulator`, Copyright 2026 joyrider3774 (<https://github.com/joyrider3774/chgame_emulator>) | MIT |
+| SDL3 (linked into the web emulator) | Simple DirectMedia Layer 3.4.2 (<https://libsdl.org>) | zlib License |
 
 The full licence texts are in the CHGame board package (`~/.arduino15/packages/CHGame/hardware/ch32v/0.4.1/`)
 and at <https://github.com/bateske/CHGame>.

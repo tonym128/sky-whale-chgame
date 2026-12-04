@@ -51,13 +51,32 @@
     <div>
       <h1>SKY WHALE <span>SALVAGE</span></h1>
       <p class="tag">Hook a chain of crates, smash pirates with your Wrecking Cable, chart a roguelite route, unleash the Whale Song, and defeat 3 Sky Bosses — in 38 KB on the CHGame handheld.</p>
-      <a class="btn" href="download/SkyWhale.chgame" download>Download SkyWhale.chgame</a>
+      <a class="btn" href="#play" id="heroPlayBtn">&#9654; Play in Browser</a>
+      <a class="btn alt" href="download/SkyWhale.chgame" download>Download SkyWhale.chgame</a>
       <a class="btn alt" href="#reel">Watch the reel</a>
     </div>
   </div>
 </header>
 
 <main class="wrap">
+  <section id="play">
+    <h2>Play in your browser</h2>
+    <div id="emuBox" style="max-width:560px;margin:0 auto;border:4px solid var(--gold);box-shadow:8px 8px 0 #000a;background:#0a1640;text-align:center;">
+      <div id="emuCover" style="position:relative;cursor:pointer;">
+        <img src="media/shot_title.png" alt="Click to launch Sky Whale Salvage in the CHGame web emulator" style="width:100%;height:auto;opacity:.9;">
+        <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(10,22,64,.45);gap:12px;">
+          <button type="button" id="launchEmu" class="btn" style="font-size:20px;cursor:pointer;margin:0;">&#9654; Click to Play Now</button>
+          <span style="font-size:13px;color:var(--cream);background:rgba(10,22,64,.85);padding:4px 10px;">Runs the real CHGame binary in WebAssembly (saves in browser)</span>
+        </div>
+      </div>
+    </div>
+    <p class="note">
+      <kbd>Arrows</kbd> Fly / Menu &middot; <kbd>X</kbd> A (Hook / Select) &middot; <kbd>Z</kbd> B (Fire / Back) &middot;
+      <kbd>Right Shift</kbd> SELECT (Whale Song) &middot; <kbd>Enter</kbd> START &middot;
+      <a href="emu/play.html" target="_blank" rel="noopener">Open standalone player &nearr;</a>
+    </p>
+  </section>
+
   <section id="reel">
     <h2>Sizzle reel</h2>
     <div class="reel">
@@ -129,5 +148,18 @@
     <p>Free to download and redistribute unmodified and free of charge, complete with <a href="LICENSE.txt">LICENSE.txt</a> and <a href="THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES.md</a>. Proprietary binary release &mdash; no source code is included.</p>
   </div>
 </footer>
+<script>
+(function () {
+  var launched = false;
+  function launch() {
+    if (launched) return;
+    launched = true;
+    var box = document.getElementById('emuBox');
+    box.innerHTML = '<iframe src="emu/play.html" title="Sky Whale Salvage CHGame Emulator" style="display:block;width:100%;height:635px;border:0;" allow="autoplay; fullscreen"></iframe>';
+  }
+  document.getElementById('emuCover').addEventListener('click', launch);
+  document.getElementById('heroPlayBtn').addEventListener('click', function () { launch(); });
+})();
+</script>
 </body>
 </html>
